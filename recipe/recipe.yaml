@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.3.3"
+  version: "0.3.4"
 
 package:
   name: servicex-mcp
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/s/servicex_mcp/servicex_mcp-${{ version }}.tar.gz
-  sha256: de41538ade7dcc74d81aaf06ba3d03b686a7cc756e2a38d6bfd2914a6f49f08c
+  sha256: 08f66af4723a61e264cb6be12a118e237bdbb2d1abef6c4d5dff4066dca41ab8
 
 build:
   number: 0
