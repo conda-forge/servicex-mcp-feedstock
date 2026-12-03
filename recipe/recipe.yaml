@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/s/servicex_mcp/servicex_mcp-${{ version }}.tar.gz
-  sha256: 323e4c4c930be8cbbdd7e16f7a3922fef4267d4744b9f19b4b9cda4b22c3e612
+  sha256: de41538ade7dcc74d81aaf06ba3d03b686a7cc756e2a38d6bfd2914a6f49f08c
 
 build:
   number: 0
