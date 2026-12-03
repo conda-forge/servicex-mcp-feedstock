@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.3.2"
+  version: "0.3.3"
 
 package:
   name: servicex-mcp
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/s/servicex_mcp/servicex_mcp-${{ version }}.tar.gz
-  sha256: 775e546389661529e359b7578217bf9814cb2b271ee51982560ccd06bdb007b1
+  sha256: de41538ade7dcc74d81aaf06ba3d03b686a7cc756e2a38d6bfd2914a6f49f08c
 
 build:
   number: 0
@@ -30,7 +30,7 @@ requirements:
     - mcp >=2.0,<3
     - httpx2 >=2.0.0
     - pydantic >=2.11
-    - servicex >=3.3.0,<3.4.0
+    - servicex >=3.4.0,<3.5.0
     - starlette >=0.27
     - uvicorn >=0.31.1
     - af-credentials >=0.3.1
